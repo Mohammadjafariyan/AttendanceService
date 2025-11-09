@@ -1,0 +1,5 @@
+;!@Install@!UTF-8!
+Title="Attendance Service Installer"
+BeginPrompt="Do you want to install Attendance Service?"
+RunProgram="install.bat"
+;!@InstallEnd@!
